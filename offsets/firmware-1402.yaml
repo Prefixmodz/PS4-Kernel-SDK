@@ -556,7 +556,7 @@ offsets:
     category: Fake Pkgs
 
   - name: sbl_pfs_sx
-    offset: 0x02668008
+    offset: 0x0265C080
     type: void*
     category: Fake Pkgs
 
@@ -606,7 +606,7 @@ offsets:
     category: Fake Pkgs
 
   - name: sceSblKeymgrSetKeyForPfs
-    offset: 0x0062BAE0
+    offset: 0x0062C040
     type: void*
     category: Fake Pkgs
 
@@ -616,17 +616,22 @@ offsets:
     category: Fake Pkgs
 
   - name: sceSblKeymgrSetKeyStorage
-    offset: 0x0062D1B0
+    offset: 0x00625750
     type: void*
     category: Fake Pkgs
 
   - name: SceSblDriverSendMsgHook
-    offset: 0x00625853
+    offset: 0x006257F5
     type: void*
     category: Fake Pkgs
 
   - name: SceSblPfsSetKeysHook
-    offset: 0x00686A0E
+    offset: 0x006A40AA
+    type: void*
+    category: Fake Pkgs
+
+  - name: SceSblPfsSetKeysHook2
+    offset: 0x006A3E79
     type: void*
     category: Fake Pkgs
 

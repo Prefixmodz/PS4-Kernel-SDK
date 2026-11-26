@@ -630,6 +630,11 @@ offsets:
     type: void*
     category: Fake Pkgs
 
+  - name: SceSblPfsSetKeysHook2
+    offset: 0x0
+    type: void*
+    category: Fake Pkgs
+
   - name: NpdrmDecryptIsolatedRifHook
     offset: 0x0064E070
     type: void*
