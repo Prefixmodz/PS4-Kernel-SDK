@@ -585,6 +585,11 @@ offsets:
     type: void*
     category: Fake Pkgs
 
+  - name: sceSblKeymgrSmCallfunc
+    offset: 0x0
+    type: void*
+    category: Fake Pkgs
+
   - name: sceSblPfsSetKeys
     offset: 0x006252D0
     type: void*

@@ -585,6 +585,11 @@ offsets:
     type: void*
     category: Fake Pkgs
 
+  - name: sceSblKeymgrSmCallfunc
+    offset: 0x0062BC10
+    type: void*
+    category: Fake Pkgs
+
   - name: sceSblPfsSetKeys
     offset: 0x006276F0
     type: void*
@@ -809,7 +814,7 @@ offsets:
     category: Kernel Patches
 
   - name: patch_debugSettings2
-    offset: 0x004F196E
+    offset: 0x004EA75E
     type: void*
     category: Kernel Patches
 

@@ -84,6 +84,7 @@ extern "C" {
 	extern int (*fpu_kern_leave)(struct thread* td, void* ctx);
 	extern void (*Sha256Hmac)(uint8_t hash[0x20], const uint8_t* data, size_t data_size, const uint8_t* key, int key_size);
 	extern int (*sceSblDriverSendMsg)(void* msg, size_t size);
+	extern int (*sceSblKeymgrSmCallfunc)(void* payload);
 	extern int (*sceSblPfsSetKeys)(uint32_t* p_Ekh, uint32_t* p_Skh, uint8_t* p_Eekpfs, void* p_Eekc, unsigned int p_PubkeyVer, unsigned int p_KeyVer, void* p_Header, size_t p_HeaderSize, unsigned int p_Type, unsigned int p_Finalized, unsigned int p_IsDisc);
 	extern int (*RsaesPkcs1v15Dec2048CRT)(void* out, void* in, void* key);
 	extern int (*AesCbcCfb128Encrypt)(uint8_t* out, const uint8_t* in, size_t data_size, const uint8_t* key, int key_size, uint8_t* iv);
