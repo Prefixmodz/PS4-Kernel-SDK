@@ -586,7 +586,7 @@ offsets:
     category: Fake Pkgs
 
   - name: sceSblKeymgrSmCallfunc
-    offset: 0x0
+    offset: 0x0062B4D0
     type: void*
     category: Fake Pkgs
 
@@ -636,7 +636,7 @@ offsets:
     category: Fake Pkgs
 
   - name: SceSblPfsSetKeysHook2
-    offset: 0x0
+    offset: 0x006A396A
     type: void*
     category: Fake Pkgs
 
@@ -919,7 +919,7 @@ offsets:
     category: Kernel Patches
     
   - name: patch_printf_regmgr_call
-    offset: 0x0
+    offset: 0x004F5B57
     type: void*
     category: Kernel Patches
 

@@ -709,7 +709,7 @@ offsets:
 
   # Kernel Patches
   - name: patch_memcpy
-    offset: 0x002BD85D
+    offset: 0x002BDB5D
     type: void*
     category: Kernel Patches
 
